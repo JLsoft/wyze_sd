@@ -18,11 +18,13 @@ https://github.com/HclX/WyzeHacks
 
 ---
 
-[H1]
+***
+
 SERIOUSLY, if your v3 camera is still running stock firmware, and you have physical access to it, install "thingino" instead:
 
 https://thingino.com/
-[/H1]
+
+***
 
 ---
 
