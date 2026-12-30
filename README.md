@@ -1,8 +1,3 @@
-<img width="1162" height="576" alt="Screenshot_20261229_230548" src="https://github.com/user-attachments/assets/50dad503-f0dd-4cac-b690-1cb5c02d73d2" />
-
-<img width="1141" height="555" alt="Screenshot_20261229_230808" src="https://github.com/user-attachments/assets/df0c0f19-cadd-4352-aed0-dfbd2f3b30ac" />
-
----
 
 Sloppified script based on how the built-in-to-stock hello.cgi works on WyzeCam (v3) cameras' web server.
 
@@ -26,3 +21,12 @@ https://github.com/HclX/WyzeHacks
 SERIOUSLY, if your v3 camera is still running stock firmware, and you have physical access to it, install "thingino" instead:
 
 https://thingino.com/
+
+---
+
+Interface:
+
+<img width="1162" height="576" alt="Screenshot_20261229_230548" src="https://github.com/user-attachments/assets/50dad503-f0dd-4cac-b690-1cb5c02d73d2" />
+
+<img width="1141" height="555" alt="Screenshot_20261229_230808" src="https://github.com/user-attachments/assets/df0c0f19-cadd-4352-aed0-dfbd2f3b30ac" />
+
